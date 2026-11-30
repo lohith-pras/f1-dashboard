@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T22:00:05.909898+00:00",
+  "fetchedAt": "2026-11-30T03:52:00.834923+00:00",
   "season": 2026,
   "lastRace": {
     "round": 22,
@@ -455,8 +455,8 @@
     "race": "Qatar Grand Prix"
   },
   "fastestPitStop": {
-    "duration": "21.220",
-    "team": "Red Bull",
+    "duration": "27.823",
+    "team": "Audi",
     "race": "Qatar Grand Prix"
   }
 }
