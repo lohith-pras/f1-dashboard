@@ -1,43 +1,35 @@
 {
-  "fetchedAt": "2026-12-06T03:38:10.105902+00:00",
+  "fetchedAt": "2026-12-06T22:14:07.237344+00:00",
   "season": 2026,
   "lastRace": {
-    "round": 22,
-    "name": "Qatar Grand Prix",
-    "circuit": "Lusail International Circuit",
-    "podium": [
-      {
-        "pos": 1,
-        "driver": "Andrea Kimi Antonelli",
-        "team": "Mercedes",
-        "number": "12",
-        "time": "1:23:58.209"
-      },
-      {
-        "pos": 2,
-        "driver": "George Russell",
-        "team": "Mercedes",
-        "number": "63",
-        "time": "+31.476"
-      },
-      {
-        "pos": 3,
-        "driver": "Oscar Piastri",
-        "team": "McLaren",
-        "number": "81",
-        "time": "+33.017"
-      }
-    ]
-  },
-  "nextRace": {
     "round": 23,
     "name": "Abu Dhabi Grand Prix",
     "circuit": "Yas Marina Circuit",
-    "locality": "Abu Dhabi",
-    "country": "UAE",
-    "date": "2026-12-06",
-    "time": "13:00:00Z"
+    "podium": [
+      {
+        "pos": 1,
+        "driver": "Max Verstappen",
+        "team": "Red Bull",
+        "number": "3",
+        "time": "1:27:36.635"
+      },
+      {
+        "pos": 2,
+        "driver": "Oscar Piastri",
+        "team": "McLaren",
+        "number": "81",
+        "time": "+1.672"
+      },
+      {
+        "pos": 3,
+        "driver": "Andrea Kimi Antonelli",
+        "team": "Mercedes",
+        "number": "12",
+        "time": "+2.315"
+      }
+    ]
   },
+  "nextRace": {},
   "drivers": [
     {
       "pos": 1,
@@ -45,7 +37,7 @@
       "code": "ANT",
       "team": "Mercedes",
       "nationality": "Italian",
-      "points": 427,
+      "points": 442,
       "gap": "LEAD",
       "teamColor": "mercedes",
       "isLeader": true
@@ -56,8 +48,8 @@
       "code": "VER",
       "team": "Red Bull",
       "nationality": "Dutch",
-      "points": 316,
-      "gap": "\u2212111",
+      "points": 341,
+      "gap": "\u2212101",
       "teamColor": "redbull",
       "isLeader": false
     },
@@ -67,31 +59,31 @@
       "code": "RUS",
       "team": "Mercedes",
       "nationality": "British",
-      "points": 282,
-      "gap": "\u2212145",
+      "points": 292,
+      "gap": "\u2212150",
       "teamColor": "mercedes",
       "isLeader": false
     },
     {
       "pos": 4,
-      "name": "L. Hamilton",
-      "code": "HAM",
-      "team": "Ferrari",
-      "nationality": "British",
-      "points": 275,
-      "gap": "\u2212152",
-      "teamColor": "ferrari",
-      "isLeader": false
-    },
-    {
-      "pos": 5,
       "name": "L. Norris",
       "code": "NOR",
       "team": "McLaren",
       "nationality": "British",
-      "points": 274,
-      "gap": "\u2212153",
+      "points": 286,
+      "gap": "\u2212156",
       "teamColor": "mclaren",
+      "isLeader": false
+    },
+    {
+      "pos": 5,
+      "name": "L. Hamilton",
+      "code": "HAM",
+      "team": "Ferrari",
+      "nationality": "British",
+      "points": 283,
+      "gap": "\u2212159",
+      "teamColor": "ferrari",
       "isLeader": false
     },
     {
@@ -100,8 +92,8 @@
       "code": "LEC",
       "team": "Ferrari",
       "nationality": "Monegasque",
-      "points": 256,
-      "gap": "\u2212171",
+      "points": 262,
+      "gap": "\u2212180",
       "teamColor": "ferrari",
       "isLeader": false
     },
@@ -111,8 +103,8 @@
       "code": "PIA",
       "team": "McLaren",
       "nationality": "Australian",
-      "points": 182,
-      "gap": "\u2212245",
+      "points": 200,
+      "gap": "\u2212242",
       "teamColor": "mclaren",
       "isLeader": false
     },
@@ -122,8 +114,8 @@
       "code": "HAD",
       "team": "Red Bull",
       "nationality": "French",
-      "points": 126,
-      "gap": "\u2212301",
+      "points": 130,
+      "gap": "\u2212312",
       "teamColor": "redbull",
       "isLeader": false
     },
@@ -134,7 +126,7 @@
       "team": "Red Bull",
       "nationality": "New Zealander",
       "points": 91,
-      "gap": "\u2212336",
+      "gap": "\u2212351",
       "teamColor": "redbull",
       "isLeader": false
     },
@@ -144,8 +136,8 @@
       "code": "GAS",
       "team": "Alpine F1 Team",
       "nationality": "French",
-      "points": 52,
-      "gap": "\u2212375",
+      "points": 54,
+      "gap": "\u2212388",
       "teamColor": "alpine",
       "isLeader": false
     }
@@ -155,7 +147,7 @@
       "pos": 1,
       "name": "Mercedes",
       "nationality": "German",
-      "points": 709,
+      "points": 734,
       "barPct": 100,
       "teamColor": "mercedes"
     },
@@ -163,25 +155,25 @@
       "pos": 2,
       "name": "Ferrari",
       "nationality": "Italian",
-      "points": 531,
-      "barPct": 75,
+      "points": 545,
+      "barPct": 74,
       "teamColor": "ferrari"
     },
     {
       "pos": 3,
-      "name": "Red Bull",
-      "nationality": "Austrian",
-      "points": 456,
-      "barPct": 64,
-      "teamColor": "redbull"
+      "name": "McLaren",
+      "nationality": "British",
+      "points": 486,
+      "barPct": 66,
+      "teamColor": "mclaren"
     },
     {
       "pos": 4,
-      "name": "McLaren",
-      "nationality": "British",
-      "points": 456,
-      "barPct": 64,
-      "teamColor": "mclaren"
+      "name": "Red Bull",
+      "nationality": "Austrian",
+      "points": 485,
+      "barPct": 66,
+      "teamColor": "redbull"
     },
     {
       "pos": 5,
@@ -195,7 +187,7 @@
       "pos": 6,
       "name": "Alpine F1 Team",
       "nationality": "French",
-      "points": 87,
+      "points": 89,
       "barPct": 12,
       "teamColor": "alpine"
     },
@@ -203,7 +195,7 @@
       "pos": 7,
       "name": "Haas F1 Team",
       "nationality": "American",
-      "points": 31,
+      "points": 32,
       "barPct": 4,
       "teamColor": "haas"
     },
@@ -247,7 +239,7 @@
       "circuit": "Albert Park Grand Prix Circuit",
       "country": "Australia",
       "date": "2026-03-08",
-      "status": "done",
+      "status": "upcoming",
       "winner": "G. Russell"
     },
     {
@@ -256,7 +248,7 @@
       "circuit": "Shanghai International Circuit",
       "country": "China",
       "date": "2026-03-15",
-      "status": "done",
+      "status": "upcoming",
       "winner": "A. Antonelli"
     },
     {
@@ -265,7 +257,7 @@
       "circuit": "Suzuka Circuit",
       "country": "Japan",
       "date": "2026-03-29",
-      "status": "done",
+      "status": "upcoming",
       "winner": "A. Antonelli"
     },
     {
@@ -274,7 +266,7 @@
       "circuit": "Miami International Autodrome",
       "country": "USA",
       "date": "2026-05-03",
-      "status": "done",
+      "status": "upcoming",
       "winner": "A. Antonelli"
     },
     {
@@ -283,7 +275,7 @@
       "circuit": "Circuit Gilles Villeneuve",
       "country": "Canada",
       "date": "2026-05-24",
-      "status": "done",
+      "status": "upcoming",
       "winner": "A. Antonelli"
     },
     {
@@ -292,7 +284,7 @@
       "circuit": "Circuit de Monaco",
       "country": "Monaco",
       "date": "2026-06-07",
-      "status": "done",
+      "status": "upcoming",
       "winner": "A. Antonelli"
     },
     {
@@ -301,7 +293,7 @@
       "circuit": "Circuit de Barcelona-Catalunya",
       "country": "Spain",
       "date": "2026-06-14",
-      "status": "done",
+      "status": "upcoming",
       "winner": "L. Hamilton"
     },
     {
@@ -310,7 +302,7 @@
       "circuit": "Red Bull Ring",
       "country": "Austria",
       "date": "2026-06-28",
-      "status": "done",
+      "status": "upcoming",
       "winner": "G. Russell"
     },
     {
@@ -319,7 +311,7 @@
       "circuit": "Silverstone Circuit",
       "country": "UK",
       "date": "2026-07-05",
-      "status": "done",
+      "status": "upcoming",
       "winner": "C. Leclerc"
     },
     {
@@ -328,7 +320,7 @@
       "circuit": "Circuit de Spa-Francorchamps",
       "country": "Belgium",
       "date": "2026-07-19",
-      "status": "done",
+      "status": "upcoming",
       "winner": "A. Antonelli"
     },
     {
@@ -337,7 +329,7 @@
       "circuit": "Hungaroring",
       "country": "Hungary",
       "date": "2026-07-26",
-      "status": "done",
+      "status": "upcoming",
       "winner": "L. Norris"
     },
     {
@@ -346,7 +338,7 @@
       "circuit": "Circuit Park Zandvoort",
       "country": "Netherlands",
       "date": "2026-08-23",
-      "status": "done",
+      "status": "upcoming",
       "winner": "L. Norris"
     },
     {
@@ -355,7 +347,7 @@
       "circuit": "Autodromo Nazionale di Monza",
       "country": "Italy",
       "date": "2026-09-06",
-      "status": "done",
+      "status": "upcoming",
       "winner": "A. Antonelli"
     },
     {
@@ -364,7 +356,7 @@
       "circuit": "Madring",
       "country": "Spain",
       "date": "2026-09-13",
-      "status": "done",
+      "status": "upcoming",
       "winner": "A. Antonelli"
     },
     {
@@ -373,7 +365,7 @@
       "circuit": "Baku City Circuit",
       "country": "Azerbaijan",
       "date": "2026-09-26",
-      "status": "done",
+      "status": "upcoming",
       "winner": "G. Russell"
     },
     {
@@ -382,7 +374,7 @@
       "circuit": "Sepang International Circuit",
       "country": "Malaysia",
       "date": "2026-10-04",
-      "status": "done",
+      "status": "upcoming",
       "winner": "M. Verstappen"
     },
     {
@@ -391,7 +383,7 @@
       "circuit": "Marina Bay Street Circuit",
       "country": "Singapore",
       "date": "2026-10-11",
-      "status": "done",
+      "status": "upcoming",
       "winner": "M. Verstappen"
     },
     {
@@ -400,7 +392,7 @@
       "circuit": "Circuit of the Americas",
       "country": "USA",
       "date": "2026-10-25",
-      "status": "done",
+      "status": "upcoming",
       "winner": "A. Antonelli"
     },
     {
@@ -409,7 +401,7 @@
       "circuit": "Aut\u00f3dromo Hermanos Rodr\u00edguez",
       "country": "Mexico",
       "date": "2026-11-01",
-      "status": "done",
+      "status": "upcoming",
       "winner": "M. Verstappen"
     },
     {
@@ -418,7 +410,7 @@
       "circuit": "Aut\u00f3dromo Jos\u00e9 Carlos Pace",
       "country": "Brazil",
       "date": "2026-11-08",
-      "status": "done",
+      "status": "upcoming",
       "winner": "L. Norris"
     },
     {
@@ -427,7 +419,7 @@
       "circuit": "Las Vegas Strip Street Circuit",
       "country": "USA",
       "date": "2026-11-22",
-      "status": "done",
+      "status": "upcoming",
       "winner": "M. Verstappen"
     },
     {
@@ -436,7 +428,7 @@
       "circuit": "Lusail International Circuit",
       "country": "Qatar",
       "date": "2026-11-29",
-      "status": "done",
+      "status": "upcoming",
       "winner": "A. Antonelli"
     },
     {
@@ -445,18 +437,19 @@
       "circuit": "Yas Marina Circuit",
       "country": "UAE",
       "date": "2026-12-06",
-      "status": "next"
+      "status": "upcoming",
+      "winner": "M. Verstappen"
     }
   ],
   "fastestLap": {
-    "time": "1:25.407",
-    "driver": "ANT",
-    "team": "Mercedes",
-    "race": "Qatar Grand Prix"
+    "time": "1:27.335",
+    "driver": "VER",
+    "team": "Red Bull",
+    "race": "Abu Dhabi Grand Prix"
   },
   "fastestPitStop": {
-    "duration": "27.823",
-    "team": "Audi",
-    "race": "Qatar Grand Prix"
+    "duration": "20.983",
+    "team": "Williams",
+    "race": "Abu Dhabi Grand Prix"
   }
 }
