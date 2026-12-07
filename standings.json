@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T22:14:07.237344+00:00",
+  "fetchedAt": "2026-12-07T03:57:07.728329+00:00",
   "season": 2026,
   "lastRace": {
     "round": 23,
@@ -59,8 +59,8 @@
       "code": "RUS",
       "team": "Mercedes",
       "nationality": "British",
-      "points": 292,
-      "gap": "\u2212150",
+      "points": 294,
+      "gap": "\u2212148",
       "teamColor": "mercedes",
       "isLeader": false
     },
@@ -70,8 +70,8 @@
       "code": "NOR",
       "team": "McLaren",
       "nationality": "British",
-      "points": 286,
-      "gap": "\u2212156",
+      "points": 284,
+      "gap": "\u2212158",
       "teamColor": "mclaren",
       "isLeader": false
     },
@@ -147,7 +147,7 @@
       "pos": 1,
       "name": "Mercedes",
       "nationality": "German",
-      "points": 734,
+      "points": 736,
       "barPct": 100,
       "teamColor": "mercedes"
     },
@@ -161,19 +161,19 @@
     },
     {
       "pos": 3,
-      "name": "McLaren",
-      "nationality": "British",
-      "points": 486,
-      "barPct": 66,
-      "teamColor": "mclaren"
-    },
-    {
-      "pos": 4,
       "name": "Red Bull",
       "nationality": "Austrian",
       "points": 485,
       "barPct": 66,
       "teamColor": "redbull"
+    },
+    {
+      "pos": 4,
+      "name": "McLaren",
+      "nationality": "British",
+      "points": 484,
+      "barPct": 66,
+      "teamColor": "mclaren"
     },
     {
       "pos": 5,
